@@ -1,0 +1,4 @@
+﻿src/app/api/parse-form/route.ts(42,13): error TS7034: Variable 'questions' implicitly has type 'any[]' in some locations where its type cannot be determined.
+src/app/api/parse-form/route.ts(115,13): error TS7005: Variable 'questions' implicitly has an 'any[]' type.
+src/app/api/submit-form/route.ts(22,51): error TS2352: Conversion of type 'any[]' to type 'Record<string, string | string[]>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Index signature for type 'string' is missing in type 'any[]'.
